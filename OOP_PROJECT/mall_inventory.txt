@@ -1,0 +1,16 @@
+Electronics;EL001;Samsung Galaxy S24;20;1099.990000;799.000000;Floor 2 - TechZone A1;Samsung;SM-S921B;24;0;0.000000
+Electronics;EL002;Apple MacBook Air M3;8;1299.000000;950.000000;Floor 2 - TechZone A2;Apple;MQKQ3LL/A;12;0;0.000000
+Electronics;EL003;Sony WH-1000XM5 Headphones;15;349.990000;210.000000;Floor 2 - TechZone B1;Sony;WH1000XM5/B;12;0;0.000000
+Electronics;EL004;LG 55" OLED TV;4;1499.000000;1050.000000;Floor 1 - Electronics Hub;LG;OLED55C3PSA;24;0;0.000000
+Clothing;CL001;Men's Slim Fit Jeans;50;79.990000;35.000000;Floor 1 - FashionWear B3;Levi's;32x30;Indigo Blue;Denim;0;0.000000
+Clothing;CL002;Women's Summer Dress;35;59.990000;22.000000;Floor 1 - FashionWear B4;Zara;M;Floral Pink;Cotton;0;0.000000
+Clothing;CL003;Kids Puffer Jacket;30;45.000000;18.000000;Floor 1 - KidZone C1;H&M;8-10Y;Navy;Polyester;0;0.000000
+Clothing;CL004;Sports Running Shoes;25;120.000000;65.000000;Floor 3 - SportWorld D2;Nike;UK9;Black/White;Mesh;0;0.000000
+FoodBeverage;FB001;Nestle Mineral Water 500ml;200;1.500000;0.600000;Ground Floor - Food Court;Nestle;2026-12-31;0;1
+FoodBeverage;FB002;Organic Whole Milk 1L;60;2.990000;1.500000;Ground Floor - Supermart F1;DairyFarm;2025-07-10;1;1
+FoodBeverage;FB003;Dark Chocolate Truffle Box;40;12.990000;6.000000;Ground Floor - Supermart F2;Lindt;2026-06-30;0;0
+FoodBeverage;FB004;Fresh Orange Juice 1L;25;3.990000;1.800000;Ground Floor - Juice Corner;TropiFresh;2025-07-05;1;1
+Cosmetics;CO001;MAC Lipstick Ruby Woo;30;22.000000;9.000000;Floor 3 - BeautyZone E1;MAC;Ruby Woo;2026-08-01;0;0;0.000000
+Cosmetics;CO002;The Ordinary Niacinamide 10%;45;8.990000;3.500000;Floor 3 - BeautyZone E2;The Ordinary;N/A;2027-01-01;1;0;0.000000
+Cosmetics;CO003;Fenty Beauty Foundation;20;38.000000;15.000000;Floor 3 - BeautyZone E3;Fenty Beauty;250N;2026-10-01;1;0;0.000000
+Electronics;BS00;mmm;10;15.000000;5.000000;Floor 1;ABC;111;0;0;0.000000
